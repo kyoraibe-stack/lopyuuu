@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haiii Sayang</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+    }
+
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        position: relative;
+    }
+
+    h1 {
+        margin: 15px 0;
+        color: #ff4d6d;
+    }
+
+    img {
+        border-radius: 15px;
+        margin: 15px 0;
+    }
+
+    button {
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+        margin: 10px;
+        position: relative;
+    }
+
+    #btn_mau {
+        background: #ff4d6d;
+        color: white;
+        box-shadow: 0 5px 15px rgba(255,77,109,0.4);
+    }
+
+    #btn_mau:hover {
+        transform: scale(1.1);
+    }
+
+    #btn_gamau {
+        background: #ccc;
+        color: #333;
+        position: absolute;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Haiii Sayang</h1>
+
+    <img src="https://media3.giphy.com/media/57tYfygJ01PxLPL87z/200w.gif?cid=ecf05e47eaf35jsvkzgw045o9lifyuxx30pcbttt89n2vxte&rid=200w.gif&ct=g"
+         width="200" height="200" alt="Emoji GIF">
+
+    <h1>Mauuu tau sesuatuu gaaa??</h1>
+
+    <button id='btn_mau' onclick='alert("loppyuuuu:3")'>Mau</button>
+    <button id='btn_gamau' onclick='gamau(this)'>gamau</button>
+</div>
+
+<script>
+function gamau(id){
+    var mau = document.getElementById('btn_mau');
+    var i = Math.floor(Math.random()*300)+1;
+    var j = Math.floor(Math.random()*200)+mau.offsetTop;
+    id.style.left = i+'px';
+    id.style.top = j+'px';
+}
+</script>
+
+</body>
+</html>
